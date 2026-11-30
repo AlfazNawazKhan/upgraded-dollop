@@ -1,11 +1,4 @@
-# Video Guide: Viral YouTube Thumbnail Design in Canva
-
-**Original Tutorial**: Canva Thumbnail Tutorial Bangla | ভাইরাল থাম্বনেইল বানান ক্যানভা দিয়ে।  
-**Instructor**: Sahed Hassan (Design Mentor)
-
----
-
-## 📌 Summary
+# 📌 Summary
 Learn how to create click-worthy, viral YouTube thumbnails in Canva by mastering high-contrast color schemes, subject cutout enhancement, edge glow effects, depth-of-field blurring, and bold typography.
 
 ---
